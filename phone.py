@@ -8,6 +8,7 @@ class Phone:
         self.storage = storage
         self.ram = ram
         self.for_sale = for_sale
+        self.is_on = True
 
     def display_info(self):
         print(f"Brand    : {self.brand}")
@@ -26,3 +27,13 @@ class Phone:
             print(f"The {self.brand} {self.model} has been sold!")
         else:
             print(f"The {self.brand} {self.model} is not for sale.")
+
+    def turn_on(self):
+        print(f"The {self.brand} {self.model} is turning on.")
+
+    def turn_off(self):
+        print(f"The {self.brand} {self.model} is turning off.")
+
+
+
+
