@@ -1,8 +1,8 @@
 from phone import Phone
 
-Phone_1 = phone("Iphone 14", "Pro", "Space Gray", "128GB", "16GB", False)
-Phone_2 = phone("Asus Rog 9", "Pro", "Gray", "128GB", "16GB", False)
-Phone_3 = phone("Samsung A24", "Ultra", "Black", "128GB", "16GB", False)
+Phone_1 = Phone("Iphone 14", "Pro", "Space Gray", "128GB", "16GB", False)
+Phone_2 = Phone("Asus Rog 9", "Pro", "Gray", "128GB", "16GB", False)
+Phone_3 = Phone("Samsung A24", "Ultra", "Black", "128GB", "16GB", False)
 
 phones = [Phone_1, Phone_2, Phone_3]
 
