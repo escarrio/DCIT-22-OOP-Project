@@ -1,12 +1,12 @@
 #DeJesus
 
-class phone:
-    def __init__(self, brand, model, color, storage, Ram, for_sale):
+class Phone:
+    def __init__(self, brand, model, color, storage, ram, for_sale):
         self.brand = brand
         self.model = model
         self.color = color
         self.storage = storage
-        self.Ram = Ram
+        self.ram = ram
         self.for_sale = for_sale
 
     def display_info(self):
@@ -14,7 +14,7 @@ class phone:
         print(f"Model    : {self.model}")
         print(f"Color    : {self.color}")
         print(f"Storage  : {self.storage}")
-        print(f"RAM      : {self.Ram}")
+        print(f"RAM      : {self.ram}")
         print(f"for_sale : {self.for_sale}")
 
     def call(self):

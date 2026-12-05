@@ -1,4 +1,4 @@
-from phone import phone
+from phone import Phone
 
 Phone_1 = phone("Iphone 14", "Pro", "Space Gray", "128GB", "16GB", False)
 Phone_2 = phone("Asus Rog 9", "Pro", "Gray", "128GB", "16GB", False)
